@@ -4,7 +4,7 @@ description: >-
   Art direction, real reference photos and a real-browser visual check for 3D worlds built in three.js,
   react-three-fiber or WebGPU, so a scene reads as a real place at a real time of day instead of a tech demo. Covers
   terrain, sky and light, water, grass, trees, props, characters, motion, audio and shipping a recording. Use whenever
-  building, improving or reviewing a 3D scene, browser game world, environment, landscape, city, level, cinematic or
+  building, improving or reviewing a 3D game, three.js game, browser game world, 3D scene, environment, landscape, city, level, cinematic or
   diorama. Not for 2D UI, charts or flat illustration.
 license: MIT
 compatibility: Any agent that supports Agent Skills. The browser check needs Node.js and Playwright (Chromium, or an installed Chrome). Recipes are written for current three.js, WebGL2 or WebGPU.
