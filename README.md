@@ -148,3 +148,12 @@ If world-taste helped you build something, a ⭐ on this repo helps a lot, and I
 ## License
 
 MIT
+
+## Star history
+
+<a href="https://star-history.com/#StarKnightt/world-taste&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=StarKnightt/world-taste&type=Date&theme=dark" />
+    <img alt="Star history chart for world-taste" src="https://api.star-history.com/svg?repos=StarKnightt/world-taste&type=Date" />
+  </picture>
+</a>
