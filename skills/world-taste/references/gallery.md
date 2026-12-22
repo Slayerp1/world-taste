@@ -3,7 +3,7 @@
 Read this when: starting a world (after the brief, before the declare block), when the user gives you references,
 or when you need to know what "done" looks like.
 
-`assets/gallery/` holds frames from two worlds built with this skill and shipped in public, and `assets/gallery/range/` six AI-generated direction frames (section 5). Both worlds were made by an agent
+`assets/gallery/` holds frames from two worlds built with this skill and shipped in public, and `assets/gallery/range/` fourteen AI-generated direction frames (section 5). Both worlds were made by an agent
 from a single written brief, both download no images, models or sound files, and both went through rounds of critique
 against their references. Under each one: the brief that made it, the declare block the agent wrote,
 the references it collected, and what the check caught.
@@ -110,7 +110,7 @@ world with them.
 
 ## 5. Range: other places in the same look
 
-`assets/gallery/range/` holds six more frames: **AI-generated direction frames, not builds.** No agent built these
+`assets/gallery/range/` holds fourteen more frames: **AI-generated direction frames, not builds.** No agent built these
 worlds. They were made with an image model from the prompts below to show places this process can aim at beyond the
 two builds above. Use them the way you use a reference: for light, colour and composition, never as a promise of what one
 run will produce.
@@ -123,8 +123,16 @@ run will produce.
 | ![](../assets/gallery/range/canyon-road-golden-hour.jpg) | A desert canyon road at golden hour from a low drone height: red sandstone with deep warm shadows, a two-lane road curving away, scrub and rocks close to the camera, far mesas in warm haze. |
 | ![](../assets/gallery/range/tropical-cove.jpg) | A tropical cove at late morning from the beach: clear turquoise shallows over sand and dark reef, palm trunks and their shadows close to the camera, a green headland fading into bright haze. |
 | ![](../assets/gallery/range/autumn-forest-path.jpg) | An autumn forest path in the morning at ground level: low sun rays through orange and gold beech leaves, fallen leaves and a mossy log close to the camera, the path curving into blue-grey mist. |
+| ![](../assets/gallery/range/japanese-street-blue-hour.jpg) | An old Japanese street at blue hour after light rain, eye level: dark weathered townhouses with lattice fronts, a warm paper lantern and long reflections on damp stone, a potted maple and a wooden bucket close to the camera, the street bending away to a pagoda in blue haze. |
+| ![](../assets/gallery/range/mediterranean-cliff-town.jpg) | A Mediterranean cliffside town in late morning sun from a stone terrace: limewashed walls in cream, faded pink and ochre, bougainvillea and a chipped blue railing close to the camera, steps winding down, small boats on clear water, the next headland fading into sea haze. |
+| ![](../assets/gallery/range/jungle-trail-morning.jpg) | A jungle trail in the morning at ground level: soft sun shafts through a high canopy, a muddy path with a puddle, wet broad leaves with insect holes close to the camera, a mossy fallen trunk, a thin waterfall in the middle distance, trees fading into green-gold mist. |
+| ![](../assets/gallery/range/summer-festival-dusk.jpg) | A summer festival lane at a shrine at dusk before the crowd arrives: strings of paper lanterns of uneven brightness, a worn wooden counter, wind chimes and grill steam close to the camera, a red torii gate in the middle distance, cedars against a violet-orange sky. |
+| ![](../assets/gallery/range/savanna-golden-grass.jpg) | Savanna in golden grass in late afternoon from inside the grass: backlit seed heads close to the camera, a dry track, a wide acacia and small giraffes in the middle distance, low hills fading into warm haze. |
+| ![](../assets/gallery/range/black-sand-beach.jpg) | A volcanic black-sand beach on an overcast morning: wet sand like a mirror with a thin lace of foam and round pebbles close to the camera, a wall of basalt columns, sea stacks in the middle distance, cliffs fading into grey-blue mist. |
+| ![](../assets/gallery/range/wildflower-meadow-noon.jpg) | A wildflower meadow at spring noon, low among the flowers: poppies, daisies and buttercups with a bee close to the camera, a trodden path, an old fence and a lone oak in the middle distance, cloud shadows on hills fading into blue air. |
+| ![](../assets/gallery/range/rainy-avenue-afternoon.jpg) | A tree-lined city avenue in afternoon rain from under a cafe awning: drops falling from the edge and a wet table close to the camera, flat grey daylight, soft headlights and spray, plane trees and old stone facades fading into pale rain. |
 
-Every one of them keeps the rules in section 6: one low sun, a named time of day, something close to the camera, and
+Every one of them keeps the rules in section 6: one light source, a named time of day, something close to the camera, and
 far layers fading into haze.
 
 ## 6. What both have in common

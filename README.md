@@ -95,7 +95,7 @@ skills/world-taste/
 |-- assets/
 |   |-- gallery/             frames from The Golden Line and Paper Snow, the quality bar;
 |   |                        gallery/refs/: the real photos behind them, with credits and licences;
-|   |                        gallery/range/: six AI-generated direction frames of other places, clearly labelled
+|   |                        gallery/range/: fourteen AI-generated direction frames of other places, clearly labelled
 |   `-- lib/                 the kit (three.js WebGPU + TSL, MIT): sky and time of day, fog, sun and shadows,
 |                            terrain, grass, trees, water, post, camera director, loading screen
 |-- templates/
